@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "publicadoEm": "2026-12-02T13:40:59",
+  "publicadoEm": "2026-12-02T13:42:42",
   "pacotes": {
     "upsystem": {
       "versao": "1.1.19.7",
@@ -12,7 +12,7 @@
       "tamanho": 75306808,
       "obrigatoria": false,
       "exigeScriptBanco": false,
-      "notas": "Tela de atualização obrigatória passa a respeitar a opção  e ganha o bot+[char]0xE3+o ."
+      "notas": "Tela de atualização obrigatória passa a respeitar a opção \"Verificar atualizações ao abrir\" e ganha o botão \"Abrir sem atualizar\"."
     }
   }
 }
