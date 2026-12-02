@@ -1,18 +1,18 @@
 {
   "formato": 1,
-  "publicadoEm": "2026-12-02T11:27:23",
+  "publicadoEm": "2026-12-02T13:40:59",
   "pacotes": {
     "upsystem": {
-      "versao": "1.1.19.6",
+      "versao": "1.1.19.7",
       "urls": [
-        "UpSystem-1.1.19.6.zip",
-        "https:\/\/github.com\/diegocodigoup\/UpSystem-versoes\/releases\/download\/v1.1.19.6\/UpSystem-1.1.19.6.zip"
+        "UpSystem-1.1.19.7.zip",
+        "https:\/\/github.com\/diegocodigoup\/UpSystem-versoes\/releases\/download\/v1.1.19.7\/UpSystem-1.1.19.7.zip"
       ],
-      "sha256": "e7534ac8bbcc9a84b1b5ee1895d88def1626f9845079fb0b9375befa00a7beef",
-      "tamanho": 75310889,
+      "sha256": "8d73d9bc5c0ad67cf8c149c90269e942157e80b0fd86922d6f1a3b8a1bfcec5a",
+      "tamanho": 75306808,
       "obrigatoria": false,
-      "exigeScriptBanco": true,
-      "notas": "Versão 1.1.19.6\n- Validação do vProdLiq no XML da NF-e e NFC-e em homologação, conforme a marcação no cadastro do produto, e nas telas de venda.\n- Vencimento original no Contas a Pagar, com coluna na grid (script de banco: PAG_VENC_ORIGINAL).\n- Renegociação financeira: correção do parcelamento, da seleção de títulos e dos campos de pagamento.\n- Cadastro de Produto: NCM exibido na busca; iMendes abre já filtrando o produto selecionado.\n- NFS-e padrão nacional enviada para consumidor final sem identificação.\n- Código de barras das variações respeita a configuração da empresa.\n- Balança: correção de quantidade inválida. PDV offline passa a puxar imagens do tipo documento (espécie moeda).\n- Movimentação manual do produto: não erra mais o local de estoque e atualiza a quantidade ao mudar o estoque.\n- Ajustes visuais no Kit Balcão; campo Lucro removido do detalhe da venda no MovPedidoVenda.\n- Produção: não gera mais OP com quantidade zero (divisão por zero no custo).\n- Nova função para preencher com os produtos vendidos."
+      "exigeScriptBanco": false,
+      "notas": "Tela de atualização obrigatória passa a respeitar a opção  e ganha o bot+[char]0xE3+o ."
     }
   }
 }
