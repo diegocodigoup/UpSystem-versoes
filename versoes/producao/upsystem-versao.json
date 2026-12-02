@@ -1,18 +1,18 @@
 {
   "formato": 1,
-  "publicadoEm": "2026-11-26T16:09:09",
+  "publicadoEm": "2026-12-02T11:27:23",
   "pacotes": {
     "upsystem": {
-      "versao": "1.1.19.5",
+      "versao": "1.1.19.6",
       "urls": [
-        "UpSystem-1.1.19.5.zip",
-        "https:\/\/github.com\/diegocodigoup\/UpSystem-versoes\/releases\/download\/v1.1.19.5\/UpSystem-1.1.19.5.zip"
+        "UpSystem-1.1.19.6.zip",
+        "https:\/\/github.com\/diegocodigoup\/UpSystem-versoes\/releases\/download\/v1.1.19.6\/UpSystem-1.1.19.6.zip"
       ],
-      "sha256": "16b49e06312fe22b14b3411a9a778881e3c9518ed444a576500556424264226e",
-      "tamanho": 75300106,
+      "sha256": "e7534ac8bbcc9a84b1b5ee1895d88def1626f9845079fb0b9375befa00a7beef",
+      "tamanho": 75310889,
       "obrigatoria": false,
       "exigeScriptBanco": true,
-      "notas": "- Controle de Reservas: cancelamento de reservas em lote, inclusive das que não têm financeiro.\n- NF-e de transferência de estoque: corrigida a conversão de unidade.\n- NF-e\/NFC-e: ajuste do vProdLiq no XML (NT 2026.008).\n- Emissão de nota de pedidos faturados: atualiza o documento dos recebimentos a prazo em aberto; corrigido erro no item do pedido.\n- Balança: lançamento da taxa de serviço.\n- Venda: ajuste ao alterar o preço na busca de variação e corrigido erro ao abrir a tela de venda."
+      "notas": "Versão 1.1.19.6\n- Validação do vProdLiq no XML da NF-e e NFC-e em homologação, conforme a marcação no cadastro do produto, e nas telas de venda.\n- Vencimento original no Contas a Pagar, com coluna na grid (script de banco: PAG_VENC_ORIGINAL).\n- Renegociação financeira: correção do parcelamento, da seleção de títulos e dos campos de pagamento.\n- Cadastro de Produto: NCM exibido na busca; iMendes abre já filtrando o produto selecionado.\n- NFS-e padrão nacional enviada para consumidor final sem identificação.\n- Código de barras das variações respeita a configuração da empresa.\n- Balança: correção de quantidade inválida. PDV offline passa a puxar imagens do tipo documento (espécie moeda).\n- Movimentação manual do produto: não erra mais o local de estoque e atualiza a quantidade ao mudar o estoque.\n- Ajustes visuais no Kit Balcão; campo Lucro removido do detalhe da venda no MovPedidoVenda.\n- Produção: não gera mais OP com quantidade zero (divisão por zero no custo).\n- Nova função para preencher com os produtos vendidos."
     }
   }
 }
