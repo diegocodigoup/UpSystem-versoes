@@ -1,18 +1,18 @@
 {
   "formato": 1,
-  "publicadoEm": "2026-12-02T13:42:42",
+  "publicadoEm": "2026-12-05T10:12:45",
   "pacotes": {
     "upsystem": {
-      "versao": "1.1.19.7",
+      "versao": "1.1.19.8",
       "urls": [
-        "UpSystem-1.1.19.7.zip",
-        "https:\/\/github.com\/diegocodigoup\/UpSystem-versoes\/releases\/download\/v1.1.19.7\/UpSystem-1.1.19.7.zip"
+        "UpSystem-1.1.19.8.zip",
+        "https:\/\/github.com\/diegocodigoup\/UpSystem-versoes\/releases\/download\/v1.1.19.8\/UpSystem-1.1.19.8.zip"
       ],
-      "sha256": "8d73d9bc5c0ad67cf8c149c90269e942157e80b0fd86922d6f1a3b8a1bfcec5a",
-      "tamanho": 75306808,
+      "sha256": "055c3c4632608aac4550984d0168bec7338c2286ea56879f5622279be93ca2b8",
+      "tamanho": 75329996,
       "obrigatoria": false,
       "exigeScriptBanco": false,
-      "notas": "Tela de atualização obrigatória passa a respeitar a opção \"Verificar atualizações ao abrir\" e ganha o botão \"Abrir sem atualizar\"."
+      "notas": "Versão 1.1.19.8\n- NF-e: conferência de IBS\/CBS pela Calculadora da Receita Federal, com nova tela de conferência (a calculadora roda como serviço local e precisa do Java instalado).\n- NF-e de entrada: a aba Custos exibe os itens da nota anterior.\n- NFS-e: o campo da tela passa a considerar a configuração da NFS-e em vez da NF-e. Corrigida a geração das tags de IBS\/CBS pela Ordem de Serviço.\n- Composição de preço: cálculo conferido e corrigido.\n- CIOT: correção dos contratantes fracionados e do RNTRC.\n- Estoque: ao movimentar estoque de outra empresa, é exibido o estoque dessa empresa.\n- Produto: voltaram os atalhos Ativo\/Inativo e Promoção na grid."
     }
   }
 }
