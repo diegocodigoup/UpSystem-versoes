@@ -1,18 +1,18 @@
 {
   "formato": 1,
-  "publicadoEm": "2026-12-05T10:12:45",
+  "publicadoEm": "2026-12-10T11:56:28",
   "pacotes": {
     "upsystem": {
-      "versao": "1.1.19.8",
+      "versao": "1.1.19.9",
       "urls": [
-        "UpSystem-1.1.19.8.zip",
-        "https:\/\/github.com\/diegocodigoup\/UpSystem-versoes\/releases\/download\/v1.1.19.8\/UpSystem-1.1.19.8.zip"
+        "UpSystem-1.1.19.9.zip",
+        "https:\/\/github.com\/diegocodigoup\/UpSystem-versoes\/releases\/download\/v1.1.19.9\/UpSystem-1.1.19.9.zip"
       ],
-      "sha256": "055c3c4632608aac4550984d0168bec7338c2286ea56879f5622279be93ca2b8",
-      "tamanho": 75329996,
+      "sha256": "ec1e8baea61f586a9c7be121ff90f010a8fda1a230fa2291a0eb4d5fe9af422d",
+      "tamanho": 75351419,
       "obrigatoria": false,
-      "exigeScriptBanco": false,
-      "notas": "Versão 1.1.19.8\n- NF-e: conferência de IBS\/CBS pela Calculadora da Receita Federal, com nova tela de conferência (a calculadora roda como serviço local e precisa do Java instalado).\n- NF-e de entrada: a aba Custos exibe os itens da nota anterior.\n- NFS-e: o campo da tela passa a considerar a configuração da NFS-e em vez da NF-e. Corrigida a geração das tags de IBS\/CBS pela Ordem de Serviço.\n- Composição de preço: cálculo conferido e corrigido.\n- CIOT: correção dos contratantes fracionados e do RNTRC.\n- Estoque: ao movimentar estoque de outra empresa, é exibido o estoque dessa empresa.\n- Produto: voltaram os atalhos Ativo\/Inativo e Promoção na grid."
+      "exigeScriptBanco": true,
+      "notas": "- Nota de entrada: salva IBS\/CBS e os novos impostos e mostra a margem da composição de preço\n- PDV Offline: corrigida a duplicação de movimentações financeiras e suprimentos de caixa\n- Vendas: corrigido o cálculo dos itens ao escolher uma tabela de preço\n- NF-e, CT-e e MDF-e: bloqueado o duplo clique em Transmitir; corrigido access violation no CT-e\n- Pedido de venda: datas corrigidas ao duplicar, erro ao excluir PIX e entrega completa com R$ 0,01 restante\n- Pesquisa de produtos: busca por descrição e observação, seta para baixo funciona como Enter\n- Preço alterado no cadastro agora atualiza na pesquisa do PDV\n- Conferência: nova conferência usa a origem da última"
     }
   }
 }
