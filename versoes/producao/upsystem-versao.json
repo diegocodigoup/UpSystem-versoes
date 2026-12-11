@@ -1,18 +1,18 @@
 {
   "formato": 1,
-  "publicadoEm": "2026-12-10T11:56:28",
+  "publicadoEm": "2026-12-11T15:35:26",
   "pacotes": {
     "upsystem": {
-      "versao": "1.1.19.9",
+      "versao": "1.1.20.0",
       "urls": [
-        "UpSystem-1.1.19.9.zip",
-        "https:\/\/github.com\/diegocodigoup\/UpSystem-versoes\/releases\/download\/v1.1.19.9\/UpSystem-1.1.19.9.zip"
+        "UpSystem-1.1.20.0.zip",
+        "https:\/\/github.com\/diegocodigoup\/UpSystem-versoes\/releases\/download\/v1.1.20.0\/UpSystem-1.1.20.0.zip"
       ],
-      "sha256": "ec1e8baea61f586a9c7be121ff90f010a8fda1a230fa2291a0eb4d5fe9af422d",
-      "tamanho": 75351419,
+      "sha256": "8d5e199bc7e5ec677f7d852fcf17220fea3f43e7c08500c006831d97981a8658",
+      "tamanho": 75351886,
       "obrigatoria": false,
       "exigeScriptBanco": true,
-      "notas": "- Nota de entrada: salva IBS\/CBS e os novos impostos e mostra a margem da composição de preço\n- PDV Offline: corrigida a duplicação de movimentações financeiras e suprimentos de caixa\n- Vendas: corrigido o cálculo dos itens ao escolher uma tabela de preço\n- NF-e, CT-e e MDF-e: bloqueado o duplo clique em Transmitir; corrigido access violation no CT-e\n- Pedido de venda: datas corrigidas ao duplicar, erro ao excluir PIX e entrega completa com R$ 0,01 restante\n- Pesquisa de produtos: busca por descrição e observação, seta para baixo funciona como Enter\n- Preço alterado no cadastro agora atualiza na pesquisa do PDV\n- Conferência: nova conferência usa a origem da última"
+      "notas": "- Corrigido access violation ao abrir a manutenção do pedido de compra\r\n- Corrigido access violation ao consultar e cancelar CT-e antigos\r\n- Corrigido erro SQL -303 ao apertar F9 no balcão\r\n"
     }
   }
 }
